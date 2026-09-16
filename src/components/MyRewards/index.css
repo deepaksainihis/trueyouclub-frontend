@@ -1,0 +1,91 @@
+.rewardscrad {
+    padding: 40px;
+    border-radius: 10px;
+    flex-direction: row;
+    flex-wrap: wrap;
+    margin: 0 0 45px;
+}
+.rewardscrad .rewardscradtext {
+    width: calc(100% - 400px);
+    padding-right: 24px;
+}
+.rewardscrad .rewardscradtext h3 {
+    font-size: 25px;
+    font-weight: 600;
+    margin: 0 0 10px;
+    line-height: normal;
+    text-transform: capitalize;
+}
+.rewardscrad .star-rating {
+    width: 400px;
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+.rewardscrad .star-rating button {
+    border: none;
+    background-color: #F5F7F9;
+    height: 60px;
+    width: 60px;
+    border-radius: 10px;
+    font-size: 34px;
+    color: #40658B;
+    outline: none;
+    box-shadow: none;
+    cursor: unset;
+}
+.rewardscrad .star-rating button.on {
+    background-color: #FFF9DD;
+    color: #FFB800;
+}
+
+
+@media screen and (max-width:991px){
+    .rewardscrad .star-rating {
+        width: 240px;
+        gap: 10px;
+    }
+    .rewardscrad .star-rating button {
+        height: 40px;
+        width: 40px;
+        font-size: 24px;
+    }
+    .rewardscrad .rewardscradtext {
+        width: calc(100% - 240px);
+        padding-right: 24px;
+    }
+    .rewardscrad {
+        padding: 20px;
+        margin: 0 0 35px;
+    }
+    .rewardscrad .rewardscradtext h3 {
+        font-size: 20px;
+    }
+}
+@media screen and (max-width:767px){
+    .rewardscrad .star-rating {
+        width: 100%;
+    }
+    .rewardscrad .rewardscradtext {
+        width: 100%;
+        padding: 0 0 24px;
+    }
+}
+@media screen and (max-width:480px){
+    .rewardscrad {
+        padding: 15px;
+    }
+    .rewardscrad .star-rating {
+        gap: 5px;
+    }
+    .rewardscrad .rewardscradtext {
+        padding: 0 0 15px;
+    }
+    .rewardscrad .star-rating button {
+        height: 35px;
+        width: 35px;
+        border-radius: 5px;
+        font-size: 20px;
+    }
+}

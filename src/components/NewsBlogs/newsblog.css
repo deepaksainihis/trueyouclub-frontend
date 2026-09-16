@@ -1,0 +1,140 @@
+.blogcard.card {
+    padding: 15px 15px 25px;
+    position: relative;
+    border-radius: 10px;
+    height: 100%;
+}
+.blogcard .cradimg {
+    height: 214px;
+    border-radius: 10px;
+}
+.blogcard .cradimg img{
+    transition: all 0.35s ease-in-out;
+}
+.blogcard .cradimg video{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.blogcard:hover .cradimg img{
+   transform: scale(1.2);
+}
+.blogcard.card .cradtextouter {
+    width: 100%;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 25px;
+    height: calc(100% - 213px);
+    padding-top: 25px;
+}
+.blogcard.card .cradtextouter .card-title.h5 {
+    font-size: 20px;
+    font-weight: 600;
+    margin: 0 0 10px;
+}
+.blogcard.card .cradtextouter .card-text{
+    color: #40658B;
+    font-size: 14px;
+    line-height: 22px;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 3;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    word-break: break-word;
+}
+.blogcard.card .cradtextouter .card-text span{
+    font-size: 14px !important;
+    line-height: 22px;
+    color: var(--color-denim) !important;
+    font-family: var(--roboto-font) !important;
+}
+.blogcard.card .cradtextouter .card-text ul{
+    padding-inline-start: 0px !important;
+}
+.blogcard.card .cradtextouter .card-text p{
+    margin-top: 0 !important;
+    margin-bottom: 6px !important;
+}
+.blogcard.card .cradtextouter .cradtext ul.list-group {
+    flex-direction: row;
+    border: none !important;
+    gap: 14px;
+    margin: 0 0 25px;
+}
+.blogcard.card .cradtextouter .cradtext ul.list-group li.list-group-item {
+    border: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 12px;
+    line-height: 17px;
+    font-weight: 600;
+}
+.blogcard.card .cradtextouter .cradlink {
+    width: 100%;
+}
+.blogcard.card .cradtextouter .cradlink .custom-btn {
+    font-size: 14px;
+    padding: 16px 30px;
+}
+.blogcard.card:hover .cradtextouter .cradlink .custom-btn{
+    background-color: var(--color-bright-blue);
+    color: var(--color-white);
+    border-color: var(--color-bright-blue);    
+    box-shadow: 8px 6px 15px 0px rgba(0, 97, 222, 0.25);
+}
+@media screen and (max-width:1199px) {
+    .newscardouter {
+        gap: 15px;
+    }
+    .newscard.card {
+        padding: 10px;
+    }
+    .newscard.card .cradtextouter {
+        padding-left: 15px;
+        gap: 15px;
+    }
+    .newscard.card .cradtextouter .cradtext {
+        width: 100%;
+        padding-right: 0;
+    }
+    .newscard.card .cradtextouter .cradlink a.custom-btn {
+        padding: 9px 10px;
+    }
+    .newscard.card .cradtextouter .cradtext .card-title.h5 {
+        line-height: 1.2;
+        margin: 0 0 10px;
+    }
+    .blogcard.card .cradtextouter .card-title.h5{
+        font-size: 18px;
+    }
+}
+@media screen and (max-width:991px) {
+    .newscard.card {
+        flex-direction: column;
+    }
+    .newscard.card .cradimg {
+        width: 100%;
+    }
+    .newscard.card .cradtextouter{
+        padding: 15px 0 0;
+        width: 100%;
+    }
+}
+@media screen and (max-width:575px) {
+    .newscard.card {
+        padding: 15px;
+        flex-wrap: wrap;
+    }
+    .newscard.card .cradimg {
+        width: 100%;
+    }
+    .newscard.card .cradtextouter {
+        padding-left: 0;
+        padding-top: 15px;
+        width: 100%;
+    }
+}

@@ -1,0 +1,165 @@
+.dashboardprofile {
+    padding: 60px 22px 0;
+}
+.dashboardprofile .profilecard.card {
+    border-radius: 11px;
+    background-color: #F5F7F9;
+    padding: 15px;
+    text-align: center;
+    border: 0;
+}
+.dashboardprofile .profilecard.card .dashboardprofileimg {
+    height: 82px;
+    width: 82px;
+    margin: -56px auto 10px;
+    border-radius: 50%;
+    border: solid 4px #fff;
+}
+.dashboardprofile .profilecard.card h4 {
+    font-size: 20px;
+    color: var(--color-blue-zodiac);
+    font-weight: 600;
+    text-transform: capitalize;
+    line-height: 21px;
+    margin: 0 0 10px;
+}
+.dashboardprofile .profilecard p.usernamedash {
+    color: #40658B;
+}
+.userbadge {
+    margin: 0 0 -27px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.userbadge span.badge.bg-primary {
+    background: #112B4D !important;
+    border-radius: 20px;
+    padding: 7px 10px 6px;
+    font-size: 14px;
+    text-transform: uppercase;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+    line-height: 12px;
+}
+.slidbarlinks {
+    padding: 20px;
+}
+.slidbarlinks a {
+    padding: 20px;
+    position: relative;
+    display: flex;
+    gap: 8px;
+    font-size: 16px;
+    color: #0A2540;
+    font-weight: 500;
+    background-color: #F5F7F9;
+    border-radius: 50px;
+    height: 60px;
+    align-items: center;
+    line-height: normal;
+    transition: all 0.35s ease-in-out;
+}
+.slidbarlinks a span{
+    display: flex;
+    transition: all 0.35s ease-in-out;
+}
+
+.slidbarlinks a:not(:last-child){
+    margin-bottom: 16px;
+}
+.slidbarlinks a:hover,
+.slidbarlinks a.active{
+    color: #fff;
+    box-shadow: 8px 6px 15px 0px rgba(0, 97, 222, 0.25);
+    background-color: var(--color-bright-blue);
+}
+.slidbarlinks a:hover span,
+.slidbarlinks a.active span{
+    filter:brightness(0) invert(1);
+}
+.sidebarwebnar {
+    padding: 13px;
+    margin: 30px 0 0;
+    position: relative;
+}
+.sidebarwebnar .closetask {
+    position: absolute;
+    height: 10px;
+    width: 10px;
+    top: -10px;
+    right: 16px;
+    background: url("data:image/svg+xml,<svg width=\"10\" height=\"10\" viewBox=\"0 0 10 10\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M1.04385 10.0035C0.778276 10.0035 0.512701 9.90567 0.303037 9.696C-0.102314 9.29065 -0.102314 8.61973 0.303037 8.21438L8.21438 0.303037C8.61973 -0.102314 9.29065 -0.102314 9.696 0.303037C10.1014 0.708388 10.1014 1.37931 9.696 1.78467L1.78466 9.696C1.58898 9.90567 1.30943 10.0035 1.04385 10.0035Z\" fill=\"%230A2540\"/><path d=\"M8.95519 10.0035C8.68961 10.0035 8.42404 9.90567 8.21438 9.696L0.303037 1.78467C-0.102314 1.37931 -0.102314 0.708388 0.303037 0.303037C0.708388 -0.102314 1.37931 -0.102314 1.78466 0.303037L9.696 8.21438C10.1014 8.61973 10.1014 9.29065 9.696 9.696C9.48634 9.90567 9.22076 10.0035 8.95519 10.0035Z\" fill=\"%230A2540\"/></svg>");
+    background-repeat: no-repeat;
+    background-position: center;
+    cursor: pointer;
+}
+.sidebarwebnar .timer {
+    margin: 0 0 10px;
+    gap: 4px;
+}
+.sidebarwebnar .timer > span {
+    font-size: 16px;
+    width: 53px;
+    height: 53px;
+    border-radius: 10px;
+    background-color: var(--color-white);
+}
+.sidebarwebnar .webnairexpiredtext {
+    top: 10px;
+}
+.sidebarwebnar .timer > span > span {
+    font-size: 10px;
+}
+.sidebarwebnar .webnairexpiredtext {
+    top: -35px;
+    left: -4px;
+    width: calc(100% + 8px);
+    height: calc(100% + 50px);
+    font-size: 0;
+    z-index: 2;
+    background: #fff;
+}
+.sidebarwebnar .webnairexpiredtext:after{
+    display: none;
+}
+@media screen and (max-width:1199px) {
+    .dashboardprofile {
+        padding: 50px 22px 22px;
+    }
+    .dashboardprofile .profilecard.card .dashboardprofileimg {
+        height: 72px;
+        width: 72px;
+        margin: -51px auto 10px;
+    }
+    .dashboardprofile .profilecard.card h4 {
+        font-size: 18px;
+        line-height: 19px;
+        margin: 0 0 5px;
+    }
+    .dashboardprofile .profilecard p.usernamedash {
+        font-size: 14px;
+    }
+    .slidbarlinks a {
+        padding: 10px 20px;
+        height: 48px;
+    }
+    .slidbarlinks a:not(:last-child) {
+        margin-bottom: 10px;
+    }
+    .sidebarwebnar {    
+        margin: 30px 0 0;
+    }
+}
+@media screen and (max-width:767px) {
+    .sidebarwebnar .timer > span {
+        font-size: 14px;
+        width: 48px;
+        height: 48px;
+        border-radius: 10px;
+        background-color: var(--color-white);
+        padding: 10px 0;
+    }
+}

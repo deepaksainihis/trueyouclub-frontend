@@ -1,0 +1,171 @@
+
+.trakglassouter {
+    display: flex;
+    gap: 35px;
+}
+.smallglass{
+    align-self: flex-end;
+}
+.smallglass .list-group {
+    flex-wrap: wrap;
+    gap: 17px;
+    border: none;
+    flex-direction: row;
+    justify-content: center;
+    max-width: 200px;
+}
+.smallglass .list-group .list-group-item {
+    padding: 0;
+    margin: 0;
+    border: none;
+}
+.lagreglass {
+    width: 218px;
+    min-width: 218px;
+    height: 329px;
+    position: relative;
+}
+.lagreglass .list-group {
+    height: calc(100% - 6px);
+    transform: perspective(442px)
+    translate3d(2px, 13px, -102px)
+    rotateX(-17deg)
+    scale3d(0.9, 1.23, 1)
+    translateY(0);
+    border-radius:20px 20px 0 0 ;
+    position: absolute;
+    z-index: 2;
+    top: 0;
+    width: 100%;
+    flex-direction: column-reverse;
+}
+.lagreglass .list-group  .tasmkmiss.list-group-item {
+    background: #fff;
+    width: 100%;
+    margin: 0 auto;
+}
+.lagreglass .list-group .list-group-item {
+    flex-basis: 0;
+    flex-grow: 1;
+    padding: 0;
+    border: none;
+    position: relative;
+    z-index: 2;
+    background-color: transparent;
+}
+.trakglassouter .glassscale {
+    padding-left: 32px;
+}
+.glassscale .list-group {
+    height: 100%;
+    flex-direction: column-reverse;
+}
+.glassscale .list-group .list-group-item {
+    flex-basis: 0;
+    flex-grow: 1;
+    padding: 0;
+    border: none;
+    padding-left: 36px;
+    border-left: solid 1px #DDDDE9;
+    border-radius: 0;
+    background-color: transparent;
+    position: relative;
+    white-space: nowrap;
+}
+.lagreglass .list-group > div:nth-child(2) {
+    border-radius: 0 0 19px 19px;
+}
+.glassscale .list-group .list-group-item:before {
+    content: "";
+    width: 21px;
+    height: 1px;
+    background: #DDDDE9;
+    position: absolute;
+    left: 0;
+    top: 0;
+}
+.glassscale .list-group .list-group-item span {
+    font-size: 12px;
+    color: #44596E;
+    text-transform: capitalize;
+    font-weight: 500;
+    display: block;
+    margin: -6px 0 0;
+}
+.glassscale .list-group .list-group-item.taskactive span {
+    color: #50C972;
+}
+
+.glassscalewaterfill{
+	position:absolute;
+	width:100%;
+	left: 0;
+	bottom:0;
+	animation-duration:4s; 
+    border-radius: 0 0 20px 20px;
+    z-index: 1;
+    background-color: #26dbf0;
+}
+.glassscalewaterfill:after {
+    content: "";
+    position: absolute;
+    top: -6px;
+    width: 100%;
+    left: 0;
+    height: 10px;
+    animation: wave 3s ease-in-out infinite;
+    background: #26dbf0;
+}
+@keyframes wave {
+    0%, 100% {
+      clip-path: polygon(0 42%, 13% 48%, 26% 55%, 41% 64%, 56% 65%, 69% 58%, 84% 45%, 100% 38%, 100% 100%, 0% 100%);
+    }
+    50% {
+      clip-path: polygon(0 63%, 14% 57%, 25% 50%, 40% 42%, 56% 40%, 71% 44%, 84% 50%, 100% 60%, 100% 100%, 0% 100%);
+    }
+}
+.day1{height: 14.2857%;animation-name:fill_14;}
+.day2{height:28.5714%;animation-name:fill_28;}
+.day3{height: 42.8571%;animation-name:fill_42;}
+.day4{height:57.1428%;animation-name:fill_57;}
+.day5{height: 71.4285%;animation-name:fill_71;}
+.day6{height:85.7142%;animation-name:fill_85;}
+.day7{height:96%;animation-name:fill_100;}
+@keyframes fill_14{
+	0%{height:0;}
+	100%{height:14%;
+    }
+}
+@keyframes fill_28{
+	0%{height:14%;}
+	100%{height:28%;}
+}
+@keyframes fill_42{
+	0%{height:28%;}
+	100%{height:42%;}
+}
+@keyframes fill_57{
+	0%{height:42%;}
+	100%{height:57%;}
+}
+@keyframes fill_71{
+	0%{height:57%;}
+	100%{height:71%;}
+}
+@keyframes fill_85{
+	0%{height:71%;}
+	100%{height:85%;}
+}
+@keyframes fill_100{
+	0%{height:85%;}
+	100%{height:96%;}
+}
+
+@media screen and (max-width:1650px) {
+    .trakglassouter {
+        gap: 5px;
+    }
+    .trakglassouter .glassscale {
+        padding-left: 10px;
+    }
+}

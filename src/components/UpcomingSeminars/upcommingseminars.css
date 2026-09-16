@@ -1,0 +1,278 @@
+.seminarcardouter {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    gap: 20px;
+}
+.seminarcard.card {
+    padding: 20px 20px 20px 15px;
+    border-radius: 10px;
+    background-color: var(--color-white);
+    flex-direction: row;
+    align-items: center;
+}
+.seminarcard:last-child{
+    margin-bottom: 20px;
+}
+.seminarcard.card .cradimg {
+    width: 156px;
+    border-radius: 10px;
+    height: 110px;
+}
+
+.seminarcard.card .cradtextouter {
+    width: calc(100% - 156px);
+    padding-left: 20px;
+    align-items: center;
+}
+
+.seminarcard.card .cradtextouter .cradtext {
+    width: calc(100% - 129px);
+    padding-right: 20px;
+}
+.seminarcard.card .cradtextouter .cradlink .custom-btn {
+    font-weight: 600;
+    font-size: 14px;
+    text-align: center;
+    text-transform: capitalize;
+    padding: 15px 26px;
+    width: 100%;
+}
+.seminarcard.card .cradtextouter .cradlink {
+    width: 129px;
+}
+.seminarcard.card .cradtextouter .cradlink .custom-btn:hover{
+    background-color: var(--color-bright-blue);
+    color: var(--color-white);
+    border-color: var(--color-bright-blue);
+    box-shadow: 8px 6px 15px 0px rgba(0, 97, 222, 0.25);
+}
+.seminarcard.card .cradtextouter .cradtext .card-title.h5 {
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.4;
+    margin: 0 0 10px;
+}
+.seminarcard.card .cradtextouter .cradtext ul.list-group {
+    flex-direction: column;
+    border: none !important;
+    gap:10px;
+}
+.seminarcard.card .cradtextouter .cradtext ul.list-group li.list-group-item {
+    border: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    align-items: flex-start;
+    gap: 4px;
+    font-size: 12px;
+    line-height: 18px;
+    font-weight: 600;
+}
+.seminarcard.card .cradtextouter .cradtext ul.list-group li.meteor.list-group-item {
+    font-weight: 400;
+}
+.seminar-sec .seminarcard.card{padding: 20px;}
+.seminar-sec .seminarcard.card .cradimg {width: 287px; height: 173px;}
+.seminar-sec .seminarcard.card .cradtextouter {width: calc(100% - 287px);padding-left: 40px;}
+.seminar-sec .seminarcard.card .cradtextouter .cradlink {width: 233px;}
+.seminar-sec .seminarcard.card .cradtextouter .cradlink .custom-btn{width: 100%;padding: 16px 26px;}
+.seminar-sec .seminarcard.card .cradtextouter .cradtext {width: calc(100% - 248px);}
+.seminar-sec .seminarcard.card .cradtextouter .cradtext .card-title.h5 {font-size: 25px;}
+.seminar-sec .seminarcard.card .cradtextouter .cradtext ul.list-group {gap: 20px;}
+.seminar-sec .seminarcard.card .cradtextouter .cradtext ul.list-group li.list-group-item:first-child{font-weight: 400;}
+.seminar-sec .seminarcard.card .cradtextouter .cradtext ul.list-group li.list-group-item {font-size: 16px;font-weight: 600;}
+.seminarcard.card .cradtextouter .cradlink .leftsets {
+    font-size: 12px;
+    text-align: center;
+    font-weight: 600;
+    color: var(--color-meteor);
+    margin: 7px 0 0;
+}
+.seminar-sec .seminarcard.card .cradtextouter .cradlink .leftsets {
+    font-size: 16px;
+    margin: 13px 0 0;
+}
+
+.seminarcard.card .cradtextouter .cradtext .timer {
+    margin: 10px 0 0;
+    gap: 2px;
+    justify-content: flex-start;
+}
+.seminarcard.card .cradtextouter .cradtext .timer > span {
+    font-size: 14px;
+    width: 44px;
+    min-width: 44px;
+    height: 44px;
+    padding: 5px 0px;
+}
+.seminarcard.card .cradtextouter .cradtext .timer > span > span {
+    font-size: 10px;
+}
+.seminarcard.card .cradtextouter .cradtext > span {
+    margin: 13px 0 0;
+    display: inline-block;
+    background: #ffd8d8;
+    padding: 7px 12px 5px;
+    border-radius: 5px;
+    font-size: 14px;
+    font-weight: 500;
+}
+.seminarcard.card .cradtextouter .cradlink .leftsets.text-danger {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 2;
+    margin: 0;
+}
+.seminarcard.card .cradtextouter .cradlink .leftsets.text-danger:after {
+    position: absolute;
+    top: 0;
+    left: 0;
+    content: "";
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    filter: progid:DXImageTransform.Microsoft.Alpha(Opacity=70);
+    opacity: 0.65;
+    border-radius: 10px;
+    background: #fff;
+}
+.seminarcard.card .cradtextouter .cradlink .leftsets.text-danger span {
+    position: absolute;
+    top: 7px;
+    margin: 0;
+    left: 0;
+    background-color: #f00;
+    color: var(--color-white) !important;
+    text-transform: uppercase;
+    font-size: 12px;
+    line-height: normal;
+    padding: 7px 11px 6px;
+    z-index: 1;
+    font-weight: 500;
+}
+.seminarcard.card .cradtextouter .cradlink .leftsets.text-danger span:after {
+    height: 0;
+    width: 0;
+    content: "";
+    bottom: 0;
+    right: -14px;
+    border-top: 13px solid #ff0000;
+    border-bottom: 14px solid #f00;
+    border-right: 14px solid transparent;
+    position: absolute;
+}
+@media screen and (max-width:1199px) {
+    .seminarcard.card .cradtextouter .cradtext {
+        width: 100%;
+        padding-right: 0;
+    }
+    .seminarcard.card .cradtextouter {
+        padding-left: 15px;
+        gap: 15px;
+    }
+    .seminarcard.card .cradtextouter .cradtext .card-title.h5 {
+        line-height: 1.2;
+    }
+    .seminarcard.card .cradtextouter .cradtext ul.list-group {
+        gap: 7px;
+    }
+    .seminarcard.card .cradtextouter .cradlink a.custom-btn {
+        padding: 9px 10px;
+    }
+    .seminarcardouter {
+        gap: 15px;
+    }
+    .seminarcard.card {
+        padding: 10px;
+    }
+    .seminarcard:last-child {
+        margin-bottom: 15px;
+    }
+    .seminar-sec .seminarcard.card .cradtextouter {
+        padding-left: 20px;
+    }
+    .seminar-sec .seminarcard.card .cradtextouter .cradtext .card-title.h5 {
+        font-size: 22px;
+    }
+    .seminar-sec .seminarcard.card .cradtextouter .cradlink {
+        width: 129px;
+    }  
+    .seminar-sec .seminarcard.card .cradtextouter .cradtext {
+        width: calc(100% - 144px);
+    }
+    .seminar-sec .seminarcard.card .cradtextouter .cradlink .leftsets {
+        font-size: 12px;
+        margin: 10px 0 0;
+    }
+    .seminar-sec .seminarcard.card .cradtextouter .cradtext ul.list-group li.list-group-item {
+        font-size: 14px;
+    }
+}
+@media screen and (max-width:991px){
+
+    .seminar-sec .seminarcard.card .cradimg {
+        width: 210px;
+    }
+    .seminar-sec .seminarcard.card .cradtextouter {
+        width: calc(100% - 210px);
+    }
+    .seminar-sec .seminarcard.card .cradtextouter .cradtext ul.list-group {
+        gap: 10px;
+    }
+    .seminarcard.card {
+        flex-direction: column;
+    }
+    .seminarcard.card .cradimg {
+        width: 100%;
+        height: 110px;
+    }
+    .seminarcard.card .cradtextouter {
+        padding: 15px 0 0;
+        width: 100%;
+    }
+    .seminar-sec .seminarcard.card {
+        flex-direction: row;
+    }
+}
+@media screen and (max-width:767px){
+    .seminar-sec .seminarcard.card{
+        flex-wrap: wrap;
+    }
+    .seminar-sec .seminarcard.card .cradimg {
+        width: 100%;
+    }
+    .seminar-sec .seminarcard.card .cradtextouter {
+        width: 100%;
+        padding: 20px 0 0;
+    }
+    .seminar-sec .seminarcard.card .cradtextouter .cradtext .card-title.h5 {
+        font-size: 20px;
+    }
+}
+@media screen and (max-width:575px) {
+    .seminarcard.card {
+        padding: 15px;
+        flex-wrap: wrap;
+    }
+    .seminarcard.card .cradimg {
+        width: 100%;
+    }
+    .seminarcard.card .cradtextouter {
+        padding-left: 0;
+        padding-top: 15px;
+        width: 100%;
+    }
+    .seminar-sec .seminarcard.card .cradtextouter .cradtext {
+        width: 100%;
+    }
+    .seminar-sec .seminarcard.card .cradtextouter .cradlink a.custom-btn {
+        padding: 12px 10px;
+    }
+    .seminar-sec .seminarcard.card .cradtextouter {
+        gap: 30px;
+    }
+}

@@ -1,0 +1,11 @@
+<svg width="218" height="329" viewBox="0 0 218 329" fill="none" xmlns="http://www.w3.org/2000/svg">
+<ellipse cx="109" cy="325" rx="109" ry="4" fill="#F0F2F4"/>
+<path opacity="0.4" d="M11.3408 0L27.3159 324.275H195.047L211.022 0H11.3408Z" fill="#C5F1FC"/>
+<path opacity="0.5" d="M27.1562 318.525L27.3163 324.275H195.047L195.207 318.205C171.133 313.491 142.614 306.064 111.342 306.064C80.0701 306.064 51.2928 313.776 27.1562 318.525Z" fill="#C5F1FC"/>
+<g style="mix-blend-mode:screen" opacity="0.5">
+<path d="M169.182 0L155.91 324.275H177.145L190.417 0H169.182Z" fill="#C5F1FC"/>
+</g>
+<g style="mix-blend-mode:multiply" opacity="0.4">
+<path d="M11.3408 0L27.3159 324.275H69.807L53.832 0H11.3408Z" fill="#C5F1FC"/>
+</g>
+</svg>

@@ -1,0 +1,56 @@
+
+.editprofilecard {
+    padding: 24px 24px 0;
+    border-radius: 10px;
+    position: relative;
+}
+
+.editprofileimg {
+    width: 224px;
+    height: 224px;
+    overflow: hidden;
+    margin: 0 auto 30px;
+    border-radius: 50%;
+    border: solid 11px #F5F7F9;
+}
+.uploadprofilebox {
+    text-align: center;
+    margin: 0 0 -29px;
+}
+.uploadprofilebox input[type=file] {
+    height: 0;
+    overflow: hidden;
+    width: 0;
+}
+.uploadprofilebox .custom-btn {
+    font-weight: 500;
+    padding: 19px 30px;
+    margin: 0 auto;
+    cursor: pointer;
+}
+.uploadprofilebox .custom-btn:hover{
+    background-color: var(--color-white);
+}
+.editprofilecard > span.error.text-danger {
+    position: absolute;
+    bottom: 38px;
+    font-size: 12px;
+    text-align: center;
+    width: 100%;
+    left: 0;
+    font-weight: 500;
+}
+@media screen and (max-width:1440px) {
+    .editprofileimg {
+        width: 150px;
+        height: 150px;
+        margin: 0 auto 20px;
+        border: solid 7px #F5F7F9;
+    }
+    .uploadprofilebox {
+        margin: 0 0 -24px;
+    }
+    .uploadprofilebox .custom-btn {
+        padding: 14px 25px;
+    }
+}

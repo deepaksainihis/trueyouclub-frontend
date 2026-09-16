@@ -1,0 +1,40 @@
+.timer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 40px 0 0;
+    gap: 20px;
+}
+.timer > span {
+    background: #F5F7F9;
+    font-size: 28px;
+    font-weight: 600;
+    color: #000;
+    width: 94px;
+    height: 73px;
+    border-radius: 5px;
+    padding: 10px 5px;
+}
+.timer > span > span {
+    font-size: 14px;
+    display: block;
+    margin: 1px 0px 0;
+    font-weight: 400;
+    color: #40658B;
+    text-transform: capitalize;
+    line-height: normal;
+}
+@media screen and (max-width:767px) {    
+    .timer {
+        gap: 4px;
+        margin: 20px 0 0;
+    }
+    .timer > span {
+        font-size: 16px;
+        width: 53px;
+        height: 53px;
+    }
+    .timer > span > span {
+        font-size: 10px;
+    }
+}

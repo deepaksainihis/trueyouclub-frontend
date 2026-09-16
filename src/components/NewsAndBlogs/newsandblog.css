@@ -1,0 +1,89 @@
+.newscardouter {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    gap: 20px;
+}
+.newscard.card {
+    padding: 20px 20px 20px 15px;
+    border-radius: 10px;
+    background-color: var(--color-white);
+    flex-direction: row;
+    align-items: center;
+}
+.newscard.card:not(:last-child){
+    margin-bottom: 20px;
+}
+.newscard.card .cradimg {
+    width: 156px;
+    border-radius: 10px;
+    height: 110px;
+}
+
+.newscard.card .cradtextouter {
+    width: calc(100% - 156px);
+    padding-left: 20px;
+    align-items: center;
+}
+.newscard.card .cradtextouter .cradlink {
+    width: 109px;
+}
+.newscard.card .cradtextouter .cradtext {
+    width: calc(100% - 109px);
+    padding-right: 20px;
+}
+.newscard.card .cradtextouter .cradlink a.custom-btn {
+    padding: 16px 10px;
+    font-weight: 600;
+    font-size: 14px;
+    width: 100%;
+    text-align: center;
+    text-transform: capitalize;
+}
+.newscard.card .cradtextouter .cradlink a.custom-btn:hover{
+    background-color: var(--color-bright-blue);
+    color: var(--color-white);
+    border-color: var(--color-bright-blue);
+    box-shadow: 8px 6px 15px 0px rgba(0, 97, 222, 0.25);
+}
+.newscard.card .cradtextouter .cradtext .card-title.h5 {
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.4;
+    margin: 0 0 10px;
+}
+.newscard.card .cradtextouter .cradtext ul.list-group {
+    flex-direction: row;
+    border: none !important;
+    gap: 14px;
+}
+.newscard.card .cradtextouter .cradtext ul.list-group li.list-group-item {
+    border: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 12px;
+    line-height: 18px;
+    font-weight: 500;
+}
+
+@media screen and (max-width:1199px) {
+    .newscard.card .cradtextouter .cradtext {
+        width: 100%;
+        padding-right: 0;
+    }
+}
+@media screen and (max-width:991px) {
+    .newscard.card {
+        flex-direction: column;
+    }
+    .newscard.card .cradimg {
+        width: 100%;
+    }
+    .newscard.card .cradtextouter {
+        padding: 15px 0 0;
+        width: 100%;
+    }
+}
