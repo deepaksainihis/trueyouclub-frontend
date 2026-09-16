@@ -1,0 +1,114 @@
+.contactinfo {
+    border: none;
+    background-color: #F9FEF5;
+    padding: 40px 30px 45px;
+    border-radius: 10px;
+}
+.contactinfo h3 {
+    font-size: 35px;
+    line-height: 41px;
+    margin: 0 0 15px;
+}
+.contactinfo p.card-text {
+    color: #40658B;
+    line-height: 25px;
+    margin: 0 0 40px;
+}
+.contactinfo  ul.list-group {
+    background: transparent !important;
+    border: none;
+    border-radius: 0;
+    gap: 30px;
+}
+.contactinfo  ul.list-group li.list-group-item,
+.contactinfo  ul.list-group li.list-group-item a {
+    padding: 0;
+    margin: 0;
+    list-style: none;
+    border: none;
+    background: transparent;
+    display: flex;
+    color: var(--color-blue-zodiac);
+    gap: 20px;
+}
+.contactinfo ul.list-group li.list-group-item .contacticon {
+    width: 72px;
+    height: 72px;
+    background: #CFE8C8;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+}
+.contactinfo ul.list-group li.list-group-item .contacticondetails {
+    width: calc(100% - 92px);
+    padding-top: 3.5px;
+}
+.contactinfo ul.list-group li.list-group-item .contacticondetails h5 {
+    font-size: 25px;
+    line-height: 29px;
+    margin: 0 0 12px;
+}
+.contactinfo ul.list-group li.list-group-item .contacticondetails p {
+    color: #40658B;
+    font-size: 18px;
+    line-height: 21px;
+}
+@media screen and (max-width:1199px) {
+    .contactinfo {
+        padding: 30px 15px;
+    }
+    .contactinfo h3 {
+        font-size: 25px;
+        line-height: 35px;
+        margin: 0 0 10px;
+    }
+    .contactinfo p.card-text {
+        margin: 0 0 25px;
+    }
+    .contactinfo  ul.list-group {
+        gap: 20px;
+    }
+    .contactinfo ul.list-group li.list-group-item .contacticon {
+        width: 60px;
+        height: 60px;
+    }
+    .contactinfo ul.list-group li.list-group-item .contacticon img {
+        max-width: 24px;
+    }
+    .contactinfo ul.list-group li.list-group-item .contacticondetails {
+        width: calc(100% - 70px);
+    }
+    .contactinfo ul.list-group li.list-group-item .contacticondetails h5 {
+        font-size: 18px;
+        line-height: 24px;
+        margin: 0 0 5px;
+    }
+    .contactinfo ul.list-group li.list-group-item .contacticondetails p {
+        font-size: 16px;
+        line-height: 20px;
+    }
+}
+@media screen and (max-width:767px) {
+    .contactinfo{
+        margin-top: 40px;
+    }
+    .contactinfo  ul.list-group li.list-group-item, .contactinfo  ul.list-group li.list-group-item a {
+        gap: 10px;
+    }
+    .contactinfo ul.list-group li.list-group-item .contacticon {
+        width: 50px;
+        height: 50px;
+    }
+    .contactinfo ul.list-group li.list-group-item .contacticondetails {
+        width: calc(100% - 60px);
+    }
+    .contactinfo ul.list-group li.list-group-item .contacticondetails h5 {
+        font-size: 16px;
+        line-height: 20px;
+    }
+    .contactinfo ul.list-group li.list-group-item .contacticondetails p {
+        font-size: 14px;
+        line-height: 18px;
+    }
+}

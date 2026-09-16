@@ -1,0 +1,95 @@
+.wantbreakcard {
+    padding: 30px;
+    border-radius: 10px;
+    background-color: var(--color-white);
+}
+.wantbreakcard h3 {
+    font-size: 25px;
+    font-weight: 600;
+    line-height: 25px;
+    margin: 0 0 13px;
+}
+.wantbreakcard p {
+    color: var(--color-denim);
+    line-height: 26px;
+    margin: 0 0 13px;
+}
+.breakcheck {
+    max-width: 157px;
+    margin: 0 auto;
+    background: #F5F7F9;
+    border-radius: 50px;
+    padding: 10px 24px 10px 29px;
+}
+.breakcheck .form-check {
+    margin: 0;
+    padding: 0;
+}
+.breakcheck input[type="checkbox"] {
+    padding: 0;
+    height: initial;
+    width: initial;
+    margin-bottom: 0;
+    display: none;
+    cursor: pointer;
+}
+.breakcheck label.form-check-label {
+    position: relative;
+    cursor: pointer;
+    transition: all 0.35s ease-in-out;
+    color: #40658B;
+    font-family: var(--roboto-font);
+    font-size: 16px;
+    font-style: normal;
+    font-weight:500;
+    line-height: 24px;
+    letter-spacing: 0.3px;
+    display: block;
+}
+.breakcheck label.form-check-label:before {
+    content: "";
+    width: 52px;
+    height: 24px;
+    position: absolute;
+    background: #fff;
+    right: 0;
+    border-radius: 20px;
+    border: solid 1px #DDDDE9;
+    cursor: pointer;
+    transition: all 0.35s ease-in-out;
+}
+.breakcheck label.form-check-label:after {
+    content: "";
+    width: 20px;
+    height: 20px;
+    position: absolute;
+    border-radius: 12px;
+    background: #40658B;
+    box-shadow: 1px 1px 2px -1px rgba(51, 51, 51, 0.30);
+    right: 30px;
+    top: 2px;
+    cursor: pointer;
+    transition: all 0.35s ease-in-out;
+}
+.breakcheck input[type="checkbox"]:checked ~ label.form-check-label:after {
+    right: 2px;
+    background: #fff;
+}
+.breakcheck input[type="checkbox"]:checked ~  label.form-check-label:before {
+    background: #04C000;
+    border-color: #04C000;
+}
+@media screen and (max-width:767px){
+    .wantbreakcard {
+        padding: 20px 15px;
+    }
+    .wantbreakcard h3 {
+        font-size: 20px;
+        margin: 0 0 10px;
+    }
+    .wantbreakcard p {
+        line-height: 22px;
+        margin: 0 0 10px;
+        font-size: 14px;
+    }
+}

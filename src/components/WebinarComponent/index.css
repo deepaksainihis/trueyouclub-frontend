@@ -1,0 +1,193 @@
+.webnarcard.card {
+    padding: 30px;
+    border-radius: 10px;
+    background-color: var(--color-white);
+    flex-direction: row;
+    position: relative;
+    align-items: center;
+}
+.webnarcard.card .cradimg {
+    width: 254px;
+    border-radius: 10px;
+    height: 162px;
+}
+
+.webnarcard.card .cradtextouter {
+    width: calc(100% - 254px);
+    padding-left: 20px;
+    align-items: center;
+}
+.webnarcard.card .cradtextouter .cradlink {
+    margin: 20px 0 0;
+}
+.webnarcard.card .cradtextouter .cradlink a.custom-btn {
+    padding: 18px 30px;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: normal;
+    text-align: center;
+    text-transform: capitalize;
+}
+.webnarcard.card .cradtextouter .cradlink a.custom-btn:hover{
+    background-color: var(--color-bright-blue);
+    color: var(--color-white);
+    border-color: var(--color-bright-blue);
+    box-shadow: 8px 6px 15px 0px rgba(0, 97, 222, 0.25);
+}
+.webnarcard.card .cradtextouter .cradtext .card-title.h5 {
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 1.4;
+    margin: 0 0 15px;
+}
+.webnarcard.card .cradtextouter .cradtext ul.list-group {
+    flex-direction: column;
+    border: none !important;
+    gap:10px;
+}
+.webnarcard.card .cradtextouter .cradtext ul.list-group li.list-group-item {
+    border: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    align-items: flex-start;
+    gap: 4px;
+    font-size: 12px;
+    line-height: 17px;
+    font-weight: 600;
+}
+.webnarcard.card .timer {
+    justify-content: flex-start;
+    margin: 0 0 0;
+    gap:4px;
+}
+.webnarcard.card .timer > span {
+    font-size: 16px;
+    width: 53px;
+    height: 53px;
+}
+.webnarcard.card .timer > span > span {
+    font-size: 10px;
+}
+.webnarexpired .cradimg{
+    pointer-events: none;
+    position: relative;
+}
+.webnarexpired .cradimg:after{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    background-color: var(--color-white);
+    opacity: 0.7;
+    filter: progid:DXImageTransform.Microsoft.Alpha(Opacity=10);
+}
+.webnarexpired .cradtextouter{
+    pointer-events: none;
+    filter: progid:DXImageTransform.Microsoft.Alpha(Opacity=70);
+    opacity: 0.5;
+}
+.webnairexpiredtext {
+    position: absolute;
+    top: 30px;
+    left: 0;
+    background-color: var(--color-bright-blue);
+    color: var(--color-white);
+    text-transform: uppercase;
+    font-size: 14px;
+    line-height: normal;
+    padding: 7px 11px 6px;
+    z-index: 1;
+    font-weight: 500;
+}
+.webnairexpiredtext:after {
+    height: 0;
+    width: 0;
+    content: "";
+    bottom: 0;
+    right: -15px;
+    border-top: 15px solid var(--color-bright-blue);
+    border-bottom: 15px solid var(--color-bright-blue);
+    border-right: 15px solid transparent;
+    position: absolute;
+}
+.webnarcard.card .cradtextouter .cradlink .timer ~ a.custom-btn {
+    display: none;
+}
+.webnarcard.card .cradtextouter span#expired-web ~ a.custom-btn {
+    display: none;
+}
+.webnairexpiredtext.exp:before{
+    pointer-events: none;
+    filter: progid:DXImageTransform.Microsoft.Alpha(Opacity=70);
+    opacity: 0.5;
+    height:100%;
+    width:100%;
+    content: "";
+    left: 0;
+    position: absolute;
+    bottom: 0;
+
+}
+span#expired-web {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 2;
+}
+span#expired-web:after {
+    position: absolute;
+    top: 0;
+    left: 0;
+    content: "";
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    filter: progid:DXImageTransform.Microsoft.Alpha(Opacity=70);
+    opacity: 0.5;
+    background: #fff;
+}
+@media screen and (max-width:1601px){
+    .webnarcard.card {
+        padding: 15px;
+    }
+    .webnarcard.card .cradimg {
+        width: 190px;
+        height: 142px;
+    }
+    .webnarcard.card .cradtextouter {
+        width: calc(100% - 190px);
+        padding-left: 15px;
+    }
+    .webnarcard.card .cradtextouter .cradlink a.custom-btn {
+        padding: 14px 20px;
+        font-size: 14px;
+    }
+    .webnairexpiredtext {
+        top: 15px;
+        font-size: 12px;
+        padding: 6px 11px 6px;
+    }
+    .webnairexpiredtext:after {
+        right: -13px;
+        border-top: 13px solid var(--color-bright-blue);
+        border-bottom: 13px solid var(--color-bright-blue);
+        border-right: 13px solid transparent;
+    }
+}
+@media screen and (max-width:991px){
+    .webnarcard.card {
+        flex-wrap: wrap;
+    }
+    .webnarcard.card .cradimg {
+        width: 100%;
+    }
+    .webnarcard.card .cradtextouter {
+        width: 100%;
+        padding: 15px 0 0;
+    }
+}

@@ -1,0 +1,104 @@
+.login-signup-outer{
+    padding-right: 31px;
+}
+.login-signup-outer .card {
+    padding: 40px 30px;
+}
+.login-signup-outer .card .card-body {
+    padding: 0;
+}
+.login-signup-outer .card .card-body p.card-text {
+    max-width: 282px;
+    margin: 0 auto 49px;
+    border-radius: 50px;
+    background-color: #F5F7F9;
+    padding: 5px;
+}
+.login-signup-outer .card .card-body .navbarlogin {
+    gap: 0;
+}
+.checkbox-c .form-check input[type="checkbox"] {
+    padding: 0;
+    height: initial;
+    width: initial;
+    margin-bottom: 0;
+    display: none;
+    cursor: pointer;
+}
+.checkbox-c .form-check label.form-check-label {
+    position: relative;
+    cursor: pointer;
+    transition: all 0.35s ease-in-out;
+    color: #40658B;
+    font-family: var(--roboto-font);
+    font-size: 12px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 20px; /* 166.667% */
+    letter-spacing: 0.3px;
+}
+.checkbox-c .form-check label.form-check-label:before {
+    content: "";
+    width: 40px;
+    height: 20px;
+    position: absolute;
+    background: #F2F2F2;
+    left: -48px;
+    border-radius: 20px;
+    border: solid 1px #E5E5E5;
+    cursor: pointer;
+    transition: all 0.35s ease-in-out;
+}
+.checkbox-c .form-check label.form-check-label:after {
+    content: "";
+    width: 16px;
+    height: 16px;
+    position: absolute;
+    border-radius: 12px;
+    background: #FFF;
+    box-shadow: 1px 1px 2px -1px rgba(51, 51, 51, 0.30);
+    left: -46px;
+    top: 2px;
+    cursor: pointer;
+    transition: all 0.35s ease-in-out;
+}
+.checkbox-c .form-check input[type="checkbox"]:checked ~ label.form-check-label:after {
+    left: -26px;
+}
+.checkbox-c .form-check input[type="checkbox"]:checked ~  label.form-check-label:before {
+    background: #3f93ff;
+    border-color: var(--color-bright-blue);
+}
+.checkbox-c .form-check {
+    margin: 0 0 0;
+    padding: 0 0 0 48px;
+}
+small.already-login {
+    color: #0A2540;
+    text-align: center;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+}
+small.already-login a{
+    color: var(--color-bright-blue);
+    font-weight: 700;
+}
+@media screen and (max-width:1199px) {
+    .login-signup-outer .card {
+        padding: 20px 15px;
+    }
+    .navbarlogin .custom-btn {
+        padding: 12px 30px;
+        font-size: 14px;
+        min-width: 120px;
+    }
+    .login-signup-outer .card .card-body p.card-text {
+        max-width: 250px;
+        margin: 0 auto 30px;
+    }
+    .login-signup-outer {
+        padding-right: 0;
+    }
+}

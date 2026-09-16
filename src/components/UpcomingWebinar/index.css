@@ -1,0 +1,117 @@
+.upcomingwebinarcard.card {
+    padding: 10px 10px 15px;
+    border-radius: 10px;
+    background-color:#FFF9EE;
+    border: solid 1px #FFE7BD;
+    flex-direction: column;
+    align-items: center;
+}
+.upcomingwebinarcard:last-child{
+    margin-bottom: 20px;
+}
+.upcomingwebinarcard.card .cradimg {
+    border-radius: 10px;    
+    width: 100%;
+    height: 132px;
+}
+
+.upcomingwebinarcard.card .cradtextouter {
+    width: 100%;
+    padding: 15px 0 0;
+    align-items: center;
+}
+.upcomingwebinarcard.card .cradtextouter .cradlink {
+    width: 100%;
+}
+.upcomingwebinarcard.card .cradtextouter .cradtext {
+    width: 100%;
+    padding: 0;
+    margin: 0 0 20px;
+}
+.upcomingwebinarcard.card .cradtextouter .cradlink a.custom-btn {
+    padding: 16px 10px;
+    font-weight: 600;
+    font-size: 14px;
+    width: 100%;
+    text-align: center;
+    text-transform: capitalize;
+}
+.upcomingwebinarcard.card .cradtextouter .cradlink a.custom-btn:hover{
+    background-color: var(--color-white);
+    color: var(--color-bright-blue);
+    border-color: var(--color-bright-blue);
+    box-shadow: 8px 6px 15px 0px rgba(0, 97, 222, 0.25);
+}
+.upcomingwebinarcard.card .cradtextouter .cradtext .card-title.h5 {
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.4;
+    margin: 0 0 15px;
+}
+.upcomingwebinarcard.card .cradtextouter .cradtext ul.list-group {
+    flex-direction: column;
+    border: none !important;
+    gap:15px;
+}
+.upcomingwebinarcard.card .cradtextouter .cradtext ul.list-group li.list-group-item {
+    border: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 12px;
+    line-height: 16px;
+    font-weight: 600;
+    background-color: transparent;
+}
+
+@media screen and (max-width:1199px) {
+    .upcomingwebinarcard.card .cradtextouter .cradtext {
+        width: 100%;
+        padding-right: 0;
+    }
+    .upcomingwebinarcard.card .cradtextouter {
+        padding-left: 15px;
+        gap: 15px;
+    }
+    .upcomingwebinarcard.card .cradtextouter .cradtext .card-title.h5 {
+        line-height: 1.2;
+        margin: 0 0 10px;
+    }
+    .upcomingwebinarcard.card .cradtextouter .cradtext ul.list-group {
+        gap: 7px;
+    }
+    .upcomingwebinarcard.card .cradtextouter .cradlink a.custom-btn {
+        padding: 9px 10px;
+    }
+    .upcomingwebinarcardouter {
+        gap: 15px;
+    }
+    .upcomingwebinarcard.card {
+        padding: 10px;
+    }
+    .upcomingwebinarcard:last-child {
+        margin-bottom: 15px;
+    }
+}
+@media screen and (max-width:991px){
+
+}
+@media screen and (max-width:767px){
+
+}
+@media screen and (max-width:575px) {
+    .upcomingwebinarcard.card {
+        padding: 15px;
+        flex-wrap: wrap;
+    }
+    .upcomingwebinarcard.card .cradimg {
+        width: 100%;
+    }
+    .upcomingwebinarcard.card .cradtextouter {
+        padding-left: 0;
+        padding-top: 15px;
+        width: 100%;
+    }
+}

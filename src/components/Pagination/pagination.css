@@ -1,0 +1,73 @@
+.paginationouter {
+    display: flex;
+    justify-content: center;
+    margin: 40px 0 0;
+}
+.paginationouter ul.pagination {
+    margin: 0;
+    padding: 0;
+    border: solid 1px #DDDDE9;
+    border-radius: 30px;
+    height: 50px;
+}
+.paginationouter ul.pagination li:first-child a, .paginationouter ul.pagination li:last-child a,
+.paginationouter ul.pagination li span{
+    width: 43px;
+}
+.paginationouter li.page-item:first-child .page-link,
+.paginationouter li.page-item:last-child .page-link{
+    font-size: 0;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-image:url('data:image/svg+xml,<svg width="12" height="13" viewBox="0 0 12 13" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M-7.78848e-08 6.49988C-7.6074e-08 6.651 0.058649 6.80227 0.175799 6.91765L6.17578 12.8267C6.41023 13.0576 6.78988 13.0576 7.02418 12.8267C7.25848 12.5958 7.25863 12.2219 7.02418 11.9912L1.44839 6.49988L7.02418 1.00859C7.25863 0.777695 7.25863 0.403798 7.02418 0.17305C6.78973 -0.0576991 6.41008 -0.057847 6.17578 0.17305L0.175799 6.08211C0.058649 6.19748 -7.96956e-08 6.34875 -7.78848e-08 6.49988ZM4.97578 6.08211L10.9758 0.17305C11.2102 -0.057847 11.5899 -0.057847 11.8242 0.17305C12.0585 0.403946 12.0586 0.777843 11.8242 1.00859L6.24838 6.49988L11.8242 11.9912C12.0586 12.2221 12.0586 12.596 11.8242 12.8267C11.5897 13.0575 11.2101 13.0576 10.9758 12.8267L4.97578 6.91765C4.85863 6.80227 4.79999 6.651 4.79999 6.49988C4.79999 6.34875 4.85863 6.19748 4.97578 6.08211Z" fill="%230A2540"/></svg>');
+}
+.paginationouter li.page-item:first-child .page-link:hover,
+.paginationouter li.page-item:last-child .page-link:hover{
+    background-image:url('data:image/svg+xml,<svg width="12" height="13" viewBox="0 0 12 13" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M-7.78848e-08 6.49988C-7.6074e-08 6.651 0.058649 6.80227 0.175799 6.91765L6.17578 12.8267C6.41023 13.0576 6.78988 13.0576 7.02418 12.8267C7.25848 12.5958 7.25863 12.2219 7.02418 11.9912L1.44839 6.49988L7.02418 1.00859C7.25863 0.777695 7.25863 0.403798 7.02418 0.17305C6.78973 -0.0576991 6.41008 -0.057847 6.17578 0.17305L0.175799 6.08211C0.058649 6.19748 -7.96956e-08 6.34875 -7.78848e-08 6.49988ZM4.97578 6.08211L10.9758 0.17305C11.2102 -0.057847 11.5899 -0.057847 11.8242 0.17305C12.0585 0.403946 12.0586 0.777843 11.8242 1.00859L6.24838 6.49988L11.8242 11.9912C12.0586 12.2221 12.0586 12.596 11.8242 12.8267C11.5897 13.0575 11.2101 13.0576 10.9758 12.8267L4.97578 6.91765C4.85863 6.80227 4.79999 6.651 4.79999 6.49988C4.79999 6.34875 4.85863 6.19748 4.97578 6.08211Z" fill="%23006AF2"/></svg>');
+}
+.paginationouter li.page-item:last-child .page-link{
+    transform: rotate(180deg);
+}
+.paginationouter li.page-item .page-link {
+    border: none !important;
+    background: transparent;
+    font-size: 15px;
+    line-height: 22px;
+    height: 100%;
+    min-width: 43px;
+    display: flex;
+    font-weight: 400;
+    align-items: center;
+    box-shadow: none !important;
+    outline: none;
+    justify-content: center;
+    color: #40658B;
+    text-align: center;
+    position: relative;
+}
+.paginationouter  li.page-item.active .page-link {
+    font-weight: 600;
+    color: var(--color-blue-zodiac);
+}  
+.paginationouter  li.page-item.active .page-link:after {
+    content: "";
+    width: 31px;
+    height: 2px;
+    background: #006AF2;
+    position: absolute;
+    bottom: 0px;
+    left: 50%;
+    transform: translateX(-50%);
+    border-radius: 10px;
+}
+.paginationouter li.page-item .page-link:hover{
+    color: #006AF2;
+}
+.paginationouter li.page-item .page-link:hover svg path{
+    fill: #006AF2 !important;
+}
+@media screen and (max-width:1199px) {
+    .paginationouter {
+        margin: 20px 0 0;
+    }
+}

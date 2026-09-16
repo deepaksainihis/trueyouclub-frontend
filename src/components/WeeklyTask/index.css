@@ -1,0 +1,218 @@
+
+.trakglassouter {
+    display: flex;
+    gap: 35px;
+}
+.smallglass{
+    align-self: flex-end;
+}
+.smallglass .list-group {
+    flex-wrap: wrap;
+    gap: 17px;
+    border: none;
+    flex-direction: row;
+    justify-content: center;
+    max-width: 200px;
+}
+.smallglass .list-group .list-group-item {
+    padding: 0;
+    margin: 0;
+    border: none;
+}
+.lagreglass {
+    width: 218px;
+    min-width: 218px;
+    height: 329px;
+    position: relative;
+}
+.lagreglass .list-group {
+    height: calc(100% - 6px);
+    transform: perspective(442px)
+    translate3d(2px, 13px, -102px)
+    rotateX(-17deg)
+    scale3d(0.9, 1.23, 1)
+    translateY(0);
+    border-radius:20px 20px 0 0 ;
+    position: absolute;
+    z-index: 2;
+    top: 0;
+    width: 100%;
+}
+.lagreglass .list-group  .taskmiss.list-group-item {
+    background: #fff;
+    width: 100%;
+    margin: 0 auto;
+}
+.lagreglass .list-group .list-group-item {
+    flex-basis: 0;
+    flex-grow: 1;
+    padding: 0;
+    border: none;
+    position: relative;
+    z-index: 2;
+    background-color: transparent;
+}
+.trakglassouter .glassscale {
+    padding-left: 32px;
+}
+.glassscale .list-group {
+    height: 100%;
+}
+.glassscale .list-group .list-group-item {
+    flex-basis: 0;
+    flex-grow: 1;
+    padding: 0;
+    border: none;
+    padding-left: 36px;
+    border-left: solid 1px #DDDDE9;
+    border-radius: 0;
+    position: relative;
+    white-space: nowrap;
+}
+.glassscale .list-group .list-group-item:before {
+    content: "";
+    width: 21px;
+    height: 1px;
+    background: #DDDDE9;
+    position: absolute;
+    left: 0;
+    top: 0;
+}
+.glassscale .list-group .list-group-item span {
+    font-size: 12px;
+    color: #44596E;
+    text-transform: capitalize;
+    font-weight: 500;
+    display: block;
+    margin: -6px 0 0;
+}
+.glassscale .list-group .list-group-item.taskactive span {
+    color: #50C972;
+}
+
+.glassscalewaterfill{
+	position:absolute;
+	width:100%;
+	left: 0;
+	bottom:0;
+	animation-duration:4s; 
+    border-radius:0 0 20px 20px;
+    z-index: 1;
+    background-color: #26dbf0;
+}
+.glassscalewaterfill:after {
+    content: "";
+    position: absolute;
+    top: -6px;
+    width: 100%;
+    left: 0;
+    height: 10px;
+    animation: wave 3s ease-in-out infinite;
+    background: #26dbf0;
+}
+@keyframes wave {
+    0%, 100% {
+      clip-path: polygon(0 42%, 13% 48%, 26% 55%, 41% 64%, 56% 65%, 69% 58%, 84% 45%, 100% 38%, 100% 100%, 0% 100%);
+    }
+    50% {
+      clip-path: polygon(0 63%, 14% 57%, 25% 50%, 40% 42%, 56% 40%, 71% 44%, 84% 50%, 100% 60%, 100% 100%, 0% 100%);
+    }
+}
+.week1{height: 11.11%;animation-name:fill_11;}
+.week2{height:22.22%;animation-name:fill_22;}
+.week3{height:33.33%;animation-name:fill_33;}
+.week4{height:44.44%;animation-name:fill_44;}
+.week5{height:55.55%;animation-name:fill_55;}
+.week6{height:66.66%;animation-name:fill_66;}
+.week7{height:77.77%;animation-name:fill_77;}
+.week8{height:88.88%;animation-name:fill_88;}
+.week9{height:96%;animation-name:fill_99;}
+@keyframes fill_11{
+	0%{height:0;}
+	100%{height:11.11%;
+    }
+}
+@keyframes fill_22{
+	0%{height:11.11%;}
+	100%{height:22.22%;}
+}
+@keyframes fill_33{
+	0%{height:22.22%;}
+	100%{height:33.33%;}
+}
+@keyframes fill_44{
+	0%{height:33.33%;}
+	100%{height:44.44%;}
+}
+@keyframes fill_55{
+	0%{height:44.44%;}
+	100%{height:55.55%;}
+}
+@keyframes fill_66{
+	0%{height:55.55%;}
+	100%{height:66.66%;}
+}
+@keyframes fill_77{
+	0%{height:66.66%;}
+	100%{height:77.77%;}
+}
+@keyframes fill_88{
+	0%{height:77.77%;}
+	100%{height:88.88%;}
+}
+@keyframes fill_99{
+	0%{height:88.88%;}
+	100%{height:96%;}
+}
+
+@media screen and (max-width:1650px) {
+    .trakglassouter {
+        gap: 5px;
+    }
+    .trakglassouter .glassscale {
+        padding-left: 10px;
+    }
+}
+@media screen and (max-width:991px) {
+    .weeklytask{margin-top: 30px;}
+}
+@media screen and (max-width:575px) {
+    .smallglass .list-group {
+        gap: 5px;
+        max-width: 95px;
+    }
+    .glassscale .list-group .list-group-item {
+        padding-left: 15px;
+    }
+    .glassscale .list-group .list-group-item:before {
+        width: 10px;
+    }
+    .lagreglass {
+        width: 178px;
+        min-width: 178px;
+        height: 265px;
+    }
+    .smallglass .list-group .list-group-item {
+        max-width: 20px;
+    }
+}
+@media screen and (max-width:380px) {
+    .smallglass .list-group .list-group-item {
+        max-width: 26px;
+    }
+    .smallglass .list-group {
+        margin: 0 0 20px;
+        max-width: 100%;
+    }
+    .trakglassouter {
+        flex-wrap: wrap;
+    }
+    .lagreglass {
+        width: 148px;
+        min-width: 148px;
+        height: 217px;
+    }
+    .trakglassouter .glassscale {
+        padding-left: 0;
+    }
+}

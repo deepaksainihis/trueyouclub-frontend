@@ -1,0 +1,329 @@
+header {
+    position: sticky;
+    top: 0;
+    z-index: 9;
+}
+nav.navbar.navbar-expand-lg.navbar-light {
+    border-bottom: solid 1px #D4DEEB;
+    background: var(--color-white);
+    padding:19px 0 19px;
+}
+header .container {
+    max-width: 1842px;
+}
+header .navbar-collapse {
+    flex-grow: 0;
+}
+.navbar-nav {
+    gap: 65px;
+}
+.navbar-nav a {
+    padding: 0 !important;
+    font-family: var(--roboto-font);
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    color: var(--color-blue-zodiac);
+    text-transform: capitalize;
+    transition: all 0.35s ease-in-out;
+}
+.navbar-nav a.active,
+.navbar-nav a:hover{
+    color: var(--color-bright-blue);
+    font-weight: 500;
+}
+.navbarlogin {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+.navbarlogin .custom-btn {
+    padding: 15px 30px;
+    font-size: 18px;
+    line-height: 17px;
+    text-align: center;
+    min-width: 136px;
+}
+
+.navprofile {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+.navprofile .notificationicon {
+    position: relative;
+}
+.navprofile .notificationicon .notificationshow {
+    position: absolute;
+    height: 8px;
+    width: 8px;
+    background: #006AF2;
+    border-radius: 50%;
+    right: 0;
+    top: 0;
+}
+
+.profiledropdown button {
+    display: flex;
+    align-items: center;
+    padding: 0;
+    margin: 0;
+    gap: 8px;
+    background: transparent;
+    border: none;
+    color: #0A2540;
+}
+.profiledropdown .dropdown-menu a.nav-link.active:before {
+    height: 25px;
+    width: 4px;
+    border-radius: 0 10px 10px 0;
+    content: "";
+    position: absolute;
+    top: 52%;
+    left: 0;
+    transform: translateY(-50%);
+    background: #006af2;
+}
+.profiledropdown button:after{
+    display: none;
+}
+.navuser-img {
+    height: 56px;
+    width: 56px;
+    background: #F9FAFC;
+    border-radius: 50%;
+    overflow: hidden;
+    padding: 3px;
+}
+.navuser-img img{
+    border-radius: 50%;
+}
+.navuserdetails {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    width: calc(100% - 64px);
+}
+.profiledropdown button:hover,
+.profiledropdown button:focus,
+.profiledropdown button.show,
+.profiledropdown button:active{
+    background-color: transparent !important;
+    color: #0A2540 !important;
+}
+.navuserdetails p {
+    margin: 0;
+    text-align: left;
+    font-size: 12px;
+    text-transform: capitalize;
+    color: #40658B;
+    font-weight: 400;
+    line-height: 14px;
+}
+.navuserdetails span.navusername {
+    font-size: 18px;
+    color: #0A2540;
+    font-weight: 700;
+    text-transform: capitalize;
+    line-height: 21px;
+}
+span.navusername:after {
+    content: "";
+    background: url('data:image/svg+xml,<svg width="14" height="9" viewBox="0 0 14 9" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M1 1.5L7 7.5L13 1.5" stroke="%230A2540" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>');
+    width: 14px;
+    height: 9px;
+    display: inline-block;
+    margin: 0 0 0 8px;
+    transition: all 0.35s ease-in-out;
+}
+.profiledropdown button.show span.navusername:after {
+    transform: rotate(-180deg);
+}
+.event-detail-img{
+    width: 200px;
+    height: 100px;
+}
+.profiledropdown .dropdown-menu.show {
+    min-width: 264px;
+    left: auto !important;
+    right: -24px;
+    border-radius: 10px;
+    border: none;
+    background: #FFF;
+    filter: drop-shadow(15px -2px 40px rgba(4, 12, 30, 0.08));
+    padding: 5px 0;
+    margin: 0;
+}
+.profiledropdown .dropdown-menu:before {
+    content: '';
+    position: absolute;
+    right: 18px;
+    top: -8px;
+    width: 0;
+    height: 0;
+    border-left: 13px solid transparent;
+    border-right: 13px solid transparent;
+    border-bottom: 8px solid #fff;
+    clear: both;
+}
+.profiledropdown .dropdown-menu a.nav-link {
+    padding: 17px 15px;
+    position: relative;
+    display: flex;
+    gap: 8px;
+    font-size: 16px;
+    color: #0A2540;
+    font-weight: 600;
+}
+.profiledropdown .dropdown-menu a.nav-link::after{
+    content: "";
+    position: absolute;
+    left: 15px;
+    bottom: 0;
+    height: 1px;
+    width: calc(100% - 30px);
+    background-color: #DDDDE9;
+}
+.profiledropdown .dropdown-menu a.nav-link:last-child::after{
+    display: none;
+}
+.fc-event.fc-event-start:has(.availability-confirm) {
+    background-color: #0a760a;
+    border-color: green;
+    cursor: pointer;
+}
+.view_event_row{
+    display: flex;
+    display: -webkit-flex;
+    flex-wrap: wrap;
+    -webkit-flex-wrap: wrap;
+    margin-bottom: 20px;
+}
+.half_col{
+    flex: 0 0 60%;
+    -webkit-flex: 0 0 60%;
+    max-width: 60%;
+}
+.half_col:not(:last-child) p{
+    margin-bottom: 10px;
+}
+.half_col:last-child{
+    flex: 0 0 40%;
+    -webkit-flex: 0 0 40%;
+    max-width: 40%;
+    text-align: right;
+}
+.half_col:last-child img{
+    max-width: 100%;
+}
+.fc-daygrid-day-frame:has(.availability-confirm){
+    background-color: #e9ffe9;
+}
+@media screen and (max-width: 1870px) {
+    .profiledropdown .dropdown-menu.show {
+        right: -9px;
+    }
+}
+@media screen and (max-width: 1199px) {
+    .navbar-nav {
+        gap: 30px;
+    }
+    .navbar-nav a {
+        font-size: 16px;
+    }
+}
+@media screen and (max-width: 991px){
+    nav.navbar.navbar-expand-lg.navbar-light button.navbar-toggler {
+        position: absolute;
+        right: 12px;
+        border: none;
+        padding: 0;
+        top: 30px;
+        box-shadow: none;
+    }
+    nav.navbar.navbar-expand-lg.navbar-light button.navbar-toggler.collapsed span {
+        background-size: 85%;
+        background-image: url('data:image/svg+xml,<svg width="33" height="23" viewBox="0 0 33 23" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M30.4361 3.20802H1.56391C-0.521303 3.20802 -0.521303 0 1.56391 0H30.4361C32.5213 0 32.5213 3.20802 30.4361 3.20802Z" fill="%230A2540"/><path d="M30.6241 12.832H6.56391C4.4787 12.832 4.4787 9.62402 6.56391 9.62402H30.6241C32.7093 9.62402 32.7093 12.832 30.6241 12.832Z" fill="%230A2540"/><path d="M30 22.4561H15.5639C13.4787 22.4561 13.4787 19.248 15.5639 19.248H30C32.0852 19.248 32.0852 22.4561 30 22.4561Z" fill="%230A2540"/></svg>');
+    }
+    nav.navbar.navbar-expand-lg.navbar-light button.navbar-toggler span{
+        background-size: 65%;
+        background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="25" height="25" viewBox="0 0 25 25" fill="none"><path d="M23.79 3.37429L3.37426 23.79C1.8998 25.2645 -0.368617 22.9961 1.10585 21.5216L21.5216 1.10588C22.996 -0.368591 25.2644 1.89982 23.79 3.37429Z" fill="%230A2540"/><path d="M21.5215 23.79L1.10575 3.37426C-0.368719 1.8998 1.89969 -0.368617 3.37416 1.10585L23.7899 21.5216C25.2643 22.996 22.9959 25.2644 21.5215 23.79Z" fill="%230A2540"/></svg>');
+    }
+    .navprofile {
+        position: absolute;
+        right: 60px;
+        top: 20px;
+    }
+    .navuserdetails{
+        display: none;
+    }
+    .navbar-nav {
+        gap: 20px;
+        padding: 20px 0 0;
+        margin: 20px 0 0;
+        border-top: solid 1px #D4DEEB;
+    }
+    
+    nav.navbar.navbar-expand-lg.navbar-light .navbarlogin {
+        position: absolute;
+        right: 60px;
+        top: 27px;
+        gap: 15px;
+    }
+    nav.navbar.navbar-expand-lg.navbar-light .navbarlogin .custom-btn {
+        padding: 12px 30px;
+        font-size: 14px;
+        min-width: auto;
+    }
+    nav.navbar.navbar-expand-lg.navbar-light {
+        padding: 25px 0;
+    }
+}
+@media screen and (max-width: 767px){
+    .navprofile {
+        gap: 15px;
+        right: 50px;
+        top: 10px;
+    }
+    a.navbar-brand {
+        max-width: 140px;
+    }
+    nav.navbar.navbar-expand-lg.navbar-light button.navbar-toggler {
+        top: 23px;
+    }
+    .profiledropdown .dropdown-menu a.nav-link {
+        padding: 10px 15px;
+        font-size: 14px;
+    }
+    .profiledropdown .dropdown-menu.show {
+        min-width: 230px;
+    }
+    nav.navbar.navbar-expand-lg.navbar-light .navbarlogin {
+        top: 18px;
+    }
+    nav.navbar.navbar-expand-lg.navbar-light .navbarlogin a.custom-btn.light-color-btn {
+        display: none;
+    }
+    nav.navbar.navbar-expand-lg.navbar-light {
+        padding: 19px 0;
+    }
+}
+@media screen and (max-width: 575px){
+    .half_col,
+    .half_col:last-child{
+        flex: 0 0 100%;
+        -webkit-flex: 0 0 100%;
+        max-width: 100%;
+        text-align: left;
+    }
+}
+@media screen and (max-width: 480px){
+    nav.navbar.navbar-expand-lg.navbar-light .navbarlogin a.custom-btn.light-color-btn {
+        display: none;
+    }
+    nav.navbar.navbar-expand-lg.navbar-light .navbarlogin .custom-btn {
+        padding: 12px 22px;
+    }
+
+}
